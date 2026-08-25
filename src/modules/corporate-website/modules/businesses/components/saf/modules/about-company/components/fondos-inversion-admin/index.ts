@@ -1,0 +1,1 @@
+export { FondosInversionAdminView } from "./FondosInversionAdminView";

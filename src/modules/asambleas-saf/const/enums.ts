@@ -1,0 +1,5 @@
+export enum TIPO_GENERACION_CP {
+    FUNCIONARIO = "1",
+    OTRO = "2",
+    FUNCIONARIO_GENERAL = "3"
+}

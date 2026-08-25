@@ -1,0 +1,28 @@
+import { CalendarIcon, CardsIcon, ProfilePersonsIcon, StatisticsIcon } from "../../../global/icons";
+
+export const NavigationItems = [
+  { icon: StatisticsIcon, label: "Agente bolsa" },
+  { icon: ProfilePersonsIcon, label: "Clientes" },
+  { icon: CardsIcon, label: "Fondos Mutuos" },
+  { icon: CalendarIcon, label: "Utilitarios" },
+  { icon: ProfilePersonsIcon, label: "Clientes" },
+  { icon: CardsIcon, label: "Fondos Mutuos" },
+  { icon: CalendarIcon, label: "Utilitarios" },
+  { icon: ProfilePersonsIcon, label: "Clientes" },
+  { icon: CardsIcon, label: "Fondos Mutuos" },
+  { icon: CalendarIcon, label: "Utilitarios" },
+  { icon: ProfilePersonsIcon, label: "Clientes" },
+  { icon: CardsIcon, label: "Fondos Mutuos" },
+  { icon: CalendarIcon, label: "Utilitarios" },
+  { icon: ProfilePersonsIcon, label: "Clientes" },
+  { icon: CardsIcon, label: "Fondos Mutuos" },
+  { icon: CalendarIcon, label: "Utilitarios" },
+  { icon: CardsIcon, label: "Fondos Mutuos" },
+  { icon: CalendarIcon, label: "Utilitarios" },
+  { icon: ProfilePersonsIcon, label: "Clientes" },
+  { icon: CardsIcon, label: "Fondos Mutuos" },
+  { icon: CalendarIcon, label: "Utilitarios" },
+  { icon: ProfilePersonsIcon, label: "Clientes" },
+  { icon: CardsIcon, label: "Fondos Mutuos" },
+  { icon: CalendarIcon, label: "Utilitarios" },
+];

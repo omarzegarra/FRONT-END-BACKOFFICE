@@ -1,0 +1,39 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Stage 1: build de Next.js
+# ─────────────────────────────────────────────────────────────────────────────
+FROM node:20.15.0 AS builder
+WORKDIR /app
+ 
+# 1) Instala dependencias
+COPY package.json package-lock.json ./
+RUN npm ci
+ 
+# 2) Copia el resto y compila
+COPY . .
+RUN npm run build
+RUN rm -f .env
+# ─────────────────────────────────────────────────────────────────────────────
+# Stage 2: runtime standalone de Next.js
+# ─────────────────────────────────────────────────────────────────────────────
+FROM node:20.15.0 AS runtime
+WORKDIR /app
+ 
+# Solo necesita el servidor standalone + estáticos
+ENV NODE_ENV=production
+ARG PORT
+ 
+# Copia el resultado de la build
+COPY --from=builder /app/.next/standalone ./
+COPY --from=builder /app/.next/static   ./.next/static
+COPY --from=builder /app/public         ./public
+ 
+# Exponemos el puerto 3000
+EXPOSE $PORT
+ 
+# Arranca el servidor standalone
+CMD ["node", "server.js"]
+
+# ---------- Stage: nginx (incluye tu nginx.conf en la imagen) ----------
+FROM nginx:alpine AS nginx
+# Copia la configuración de nginx (ajusta la ruta si tu nginx.conf está en otra carpeta)
+COPY nginx.local.conf /etc/nginx/conf.d/default.conf

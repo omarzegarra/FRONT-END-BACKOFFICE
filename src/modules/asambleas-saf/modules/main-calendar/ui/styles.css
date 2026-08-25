@@ -1,0 +1,76 @@
+.fc-toolbar-title {
+  text-transform: capitalize;
+}
+
+.fc-event {
+  padding-inline: 8px;
+  padding-block: 4px;
+  font-size: 12px;
+  border-radius: 4px;
+  color: white !important;
+}
+
+.fc-event.first-event {
+  background-color: #81adfd !important;
+  border-color: #81adfd !important;
+
+}
+
+.fc-event.second-event {
+  background-color: #e9675f !important;
+  border-color: #e9675f !important;
+}
+
+
+.fc-daygrid-day-events {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.fc-prev-button {
+  margin-right: 12px !important;
+}
+
+.fc-prevYear-button {
+  margin-right: 12px !important;
+}
+
+.aviso-event {
+  background-color: #f5a623 !important;
+  border-color: #f5a623 !important;
+
+}
+
+.fc-toolbar-title {
+  text-transform: uppercase;
+}
+
+.fc-col-header-cell {
+  background-color: #e0f2fe; 
+  color: #0c4a6e;        
+  font-weight: 600;
+}
+
+.fc-col-header-cell {
+  padding: 12px 16px !important; /* vertical horizontal */
+}
+
+.fc-weekend {
+  background-color: #e5e7eb !important; 
+  opacity: 1;
+}
+/*
+.fc .fc-button {
+  padding: 0 12px !important;
+  white-space: nowrap;
+  min-width: auto;
+}
+
+.fc .fc-button .fc-icon {
+  margin-right: 6px;
+}
+
+.fc .fc-button-text {
+  display: inline !important;
+}*/

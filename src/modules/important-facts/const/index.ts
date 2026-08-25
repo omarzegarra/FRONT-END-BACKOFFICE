@@ -1,0 +1,17 @@
+export const IMPORTANT_FACTS_API = {
+  YEARS: "saf-hdi/catalog/list-stock-years",
+  MONTHS: "saf-hdi/catalog/list-stock-months",
+  STATUSES: "saf-hdi/catalog/list-status",
+  OFFERS: "saf-hdi/catalog/list-offer",
+  FUNDS_BY_OFFER: "saf-hdi/catalog/list-fondos-offer",
+  LIST_GENERAL: "saf-hdi/important-facts/list-important-facts",
+  PUBLISH: "hdi/v1/publish-important-facts",
+  FUNDS_VIEW: "saf-hdi/catalog/list-fondos-view",
+  FUNDS_LIST: "saf-hdi/catalog/list-fondos",
+  FUNDS_WITHOUT_HDI: "saf-hdi/catalog/check-fondo-without-hdi",
+  ASSIGN_MESSAGE_WITHOUT_HDI: "hdi/v1/assign-message-without-hdi-to-fondo",
+  SAVE_IMPORTANT_FACTS: "saf-hdi/actions/save-important-facts",
+  DELETE_IMPORTANT_FACTS: "saf-hdi/actions/delete-important-facts",
+  APPROVE_IMPORTANT_FACTS: "saf-hdi/actions/aprob-important-facts",
+  EXPORT_EXCEL: "saf-hdi/important-facts/exportExcel",
+};

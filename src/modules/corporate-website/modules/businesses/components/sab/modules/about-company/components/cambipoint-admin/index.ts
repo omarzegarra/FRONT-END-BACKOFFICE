@@ -1,0 +1,1 @@
+export { CambipointAdminView } from "./CambipointAdminView";

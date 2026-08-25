@@ -1,0 +1,9 @@
+
+export const useGetInformationCard = () => {
+
+
+
+  return {
+
+  }
+}

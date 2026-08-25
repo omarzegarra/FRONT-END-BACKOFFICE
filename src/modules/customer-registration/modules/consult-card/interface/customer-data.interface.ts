@@ -1,0 +1,43 @@
+export interface ICustomerDataConsultCard {
+  accountCode: number;
+  clientName: string;
+  documentType: number;
+  documentTypeDescription: string;
+  documentNumber: string;
+  cavaliCode: number;
+  customerType: number;
+  descriptionCustomerType: string;
+  customerCode: number;
+  statusType: string;
+  descriptionStatus: string;
+  param1: number;
+  employeeName: string;
+  eapr: string;
+  erec: string;
+  edev: string;
+  esus: string;
+  valExists: string;
+  date: string;
+  time: string;
+  nbur01: string;
+  flagTerminated: boolean;
+  flagSendCard: boolean;
+  mutualFunds: boolean;
+  investementFunds: boolean;
+  descriptionAccount: string;
+  typeProduct: string;
+  company?: string;
+  hasRut: boolean;
+  extraWebTitle: string;
+  extraWebRoute: string;
+  hasUser: string;
+  extraUser: string;
+  isPlaftActive: boolean;
+  idChat: string;
+  hasException: string;
+  module?: string;
+
+  tieneFirmaCliente: boolean;
+  tieneFirmaRepresentante : boolean;
+  tieneFichaAprobada: boolean;
+}

@@ -1,0 +1,26 @@
+import { ExtraCardDataSchema } from "../schema/extraCardData.schema";
+
+export const DEFAUTL_VALUES_EXTRA_CARD_DATA: ExtraCardDataSchema = {
+  company: [],
+  question1: "",
+  question2: "",
+  question3: "",
+  question4: "",
+  question5: "",
+  typeProfile: "",
+  typeOperation: [],
+  officer: "",
+  promoter: "",
+  hasCorilLinkageSAF: "0",
+  typeCorilLinkageSAF: "",
+  typeProduct: "",
+  hasCorilLinkageSAB: "0",
+  typeCorilLinkageSAB: "",
+  hasCorilLinkageST: "0",
+  typeCorilLinkageST: "",
+  officerST: "",
+  typeSignature: "V",
+  exception: "0",
+  typeException: "",
+  otherException: "",
+};

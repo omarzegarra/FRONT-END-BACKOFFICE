@@ -1,0 +1,1 @@
+export { VerHechoImportanciaDetalle } from "./VerHechoImportanciaDetalle";

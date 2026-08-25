@@ -1,0 +1,1 @@
+export { GeneralTabForm } from "./GeneralTabForm";

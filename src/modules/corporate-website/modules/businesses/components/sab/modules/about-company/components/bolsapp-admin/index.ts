@@ -1,0 +1,1 @@
+export { BolsappAdminView } from "./BolsappAdminView";

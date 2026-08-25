@@ -1,0 +1,11 @@
+version: "3.8"
+services:
+  backoffice:
+    build:
+      context: .
+      target: runtime
+    image: backoffice-grupocoril:latest
+    container_name: backoffice
+    environment:
+      - PORT=3000
+    network_mode: "none"

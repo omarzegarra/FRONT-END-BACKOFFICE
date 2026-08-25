@@ -1,0 +1,29 @@
+services:
+  backoffice:
+    build:
+      context: .
+      dockerfile: Dockerfile.local
+      target: runtime       # tu stage runtime con node server.js
+    image: backoffice-grupocoril:latest
+    container_name: backoffice
+    environment:
+      - PORT=3000
+    networks:
+      - frontend-net
+ 
+  nginx:
+    build:
+      context: .
+      dockerfile: Dockerfile.local
+      target: nginx
+    container_name: backoffice-nginx
+    ports:
+      - "3000:80"
+    depends_on:
+      - backoffice
+    networks:
+      - frontend-net
+
+networks:
+  frontend-net:
+    driver: bridge

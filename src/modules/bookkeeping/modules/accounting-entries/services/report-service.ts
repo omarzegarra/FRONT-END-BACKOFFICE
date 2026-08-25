@@ -1,0 +1,24 @@
+import { getReportAjusteTipoCambioExportUrl, getReportBalanceComprobacion2DigitosExportUrl, getReportBalanceComprobacionConsolidadoExportUrl, getReporteBalanceEEFFExportUrl, getReportLibroCajaBancosExportUrl, getReportLibroDiarioExportUrl, getReportLibroDiarioNumeroDocumentoExportUrl, getReportLibroMayorCuentaMonedaNacionalExportUrl, getReportLibroMayorMonedaNacionalExportUrl, getReportSaldoCuentaDolares2DigitosExportUrl, getReportSaldoCuentasDolares10DigitosExportUrl } from "./accounting-entries.service";
+
+export const reportExecutors = {
+  ajusteTipoCambio: getReportAjusteTipoCambioExportUrl,
+  reportLibroDiario: getReportLibroDiarioExportUrl,
+  // libroDiarioNumeroDocumento: getReportLibroDiarioNumeroDocumentoExportUrl,
+  // libroCajaBancos: getReportLibroCajaBancosExportUrl,
+  // libroMayorMN: getReportLibroMayorMonedaNacionalExportUrl,
+  // libroMayorCuentasMN: getReportLibroMayorCuentaMonedaNacionalExportUrl,
+  // balanceComprobacionConsolidado: getReportBalanceComprobacionConsolidadoExportUrl,
+  // balanceComprobacion2Digitos: getReportBalanceComprobacion2DigitosExportUrl,
+  // saldoDolares2Digitos: getReportSaldoCuentaDolares2DigitosExportUrl,
+  // saldoDolares10Digitos: getReportSaldoCuentasDolares10DigitosExportUrl,
+
+  balanceComprobacion10Digitos: getReportBalanceComprobacionConsolidadoExportUrl,
+  balanceA10Digitos: getReporteBalanceEEFFExportUrl,
+  balanceComprobacion2Digitos: getReportBalanceComprobacion2DigitosExportUrl,
+  saldoCtas2Digitos: getReportSaldoCuentaDolares2DigitosExportUrl,
+  saldoCtas10Digitos: getReportSaldoCuentasDolares10DigitosExportUrl,
+  libroDiario: getReportLibroDiarioNumeroDocumentoExportUrl,
+  indiceLibroMayor: getReportLibroMayorMonedaNacionalExportUrl,
+  libroMayor: getReportLibroMayorCuentaMonedaNacionalExportUrl,
+  libroCajaYBanco: getReportLibroCajaBancosExportUrl
+};

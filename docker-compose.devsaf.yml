@@ -1,0 +1,10 @@
+services:
+  backofficesaf:
+    build:
+      context: .
+      dockerfile: ${DOCKERFILE:-Dockerfile}
+      target: runtime
+    image: ${CI_REGISTRY_IMAGE}:${TAG}-backofficesaf
+    container_name: back-office-frontend_develop_saf
+    ports:
+      - "${PORT_DEVSAF}:${DOCKER_IMAGE_PORT}"

@@ -1,0 +1,1 @@
+export { AddNewsForm } from "./AddNewsForm";

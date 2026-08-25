@@ -1,0 +1,18 @@
+export const REFRENDO_COLUMNS = [
+	{ key: 'type', label: 'Tipo' },
+	{ key: 'date', label: 'Fecha' },
+	{ key: 'orderNumber', label: 'N° de orden' },
+	{ key: 'policyNumber', label: 'N° de poliza' },
+	{ key: 'clientCode', label: 'Código del cliente' },
+	{ key: 'client', label: 'Cliente' },
+	{ key: 'c/v', label: 'C/V' },
+	{ key: 'title', label: 'Titulo' },	
+	{ key: 'quantity', label: 'Cantidad' },	
+	{ key: 'currency', label: 'Moneda' },	
+	{ key: 'price', label: 'Precio' },	
+	{ key: 'officer', label: 'Funcionario' },	
+	{ key: 'status', label: 'Estado' },	
+	{ key: 'firm', label: 'Firma' },	
+	{ key: 'register', label: 'Registrado' },	
+	{ key: 'refrendo', label: 'Refrendo' },	
+];

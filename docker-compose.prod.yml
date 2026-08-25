@@ -1,0 +1,30 @@
+services:
+  backoffice:
+    build:
+      context: .
+      dockerfile: ${DOCKERFILE:-Dockerfile}
+      target: runtime
+    image: ${CI_REGISTRY_IMAGE}:${TAG}-backoffice
+    container_name: backoffice
+    environment:
+      - PORT=${PORT_PROD}
+    networks:
+      - frontend-net
+
+  nginx:
+    build:
+      context: .
+      dockerfile: Dockerfile.prod
+      target: nginx
+    image: ${CI_REGISTRY_IMAGE}:${TAG}-nginx
+    container_name: backoffice-nginx
+    ports:
+    - "${PORT_PROD}:${DOCKER_IMAGE_PORT}"
+    depends_on:
+      - backoffice
+    networks:
+      - frontend-net
+ 
+networks:
+  frontend-net:
+    driver: bridge

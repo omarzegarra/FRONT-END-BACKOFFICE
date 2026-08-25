@@ -1,0 +1,17 @@
+import { EyeIcon } from "@global/icons"
+
+interface Props {
+  openModal: () => void
+}
+
+export const EyeButtonShowModal = ({ openModal }:Props) => {
+  return (
+    <button
+      className="rounded-[5px] flex items-center justify-center w-7 h-[34px] bg-blue-200 transition-all duration-300 hover:bg-blue-300"
+      onClick={openModal}
+    >
+      <EyeIcon className="text-[14px] text-white"/>
+    </button>
+  )
+}
+

@@ -1,0 +1,51 @@
+variables:
+  DOCKER_IMAGE_PORT: 80 # MANTENER ESTE VALOR
+  PORT_PROD: 8008
+  TAG_PROD: "prod"
+  PORT_DEV: 8008
+  TAG_DEV: "dev"
+  PORT_DEVSAB: 8400
+  TAG_DEV_SAB: "devsab"
+  PORT_DEVSAF: 8401
+  TAG_DEV_SAF: "devsaf"
+  PORT_DEVST: 8402
+  TAG_DEV_ST: "devst"
+  PORT_DEVCORP: 8403
+  TAG_DEV_CORP: "devcorp"
+  TAG_RELEASE: "release"
+  PORT_RELEASE: 8008
+  TAG_TEST: "test"
+  PORT_TEST: 8030
+  ENLACEPROD: "backoffice.corpcoril.local"
+  SERVERNAMEPROD: "SRVCOR-018"
+  ENLACEDEV: "backofficeqa.grupocoril.pe"
+  SERVERNAMEDEV: "SRVCorpCorilDev-003"
+  ENLACEDEVSAB: "backofficeqa-sab.grupocoril.pe"
+  SERVERNAMEDEVSAB: "SRVCorpCorilDev-003"
+  ENLACEDEVSAF: "backofficeqa-saf.grupocoril.pe"
+  SERVERNAMEDEVSAF: "SRVCorpCorilDev-003"
+  ENLACEDEVST: "backofficeqa-st.grupocoril.pe"
+  SERVERNAMEDEVST: "SRVCorpCorilDev-003"
+  ENLACEDEVCORP: "backofficeqa-corp.grupocoril.pe"
+  SERVERNAMEDEVCORP: "SRVCorpCorilDev-003"
+  ENLACEREL: "backofficerele.grupocoril.pe"
+  SERVERNAMEREL: "SRVCorpCorilDev-003"
+  ENLACETEST: "backofficetest.grupocoril.pe" 
+  SERVERNAMETEST: "SRVCorpCorilDev-003"
+  BASE_PATH: "/home/opc/app-docker-compose"
+
+stages:
+  - compliance
+  - docker-ci-compose
+  - deploy-docker-compose
+
+include:
+  - project: "datasystem3/corporativo3531325/ci-cd-project-ymls"
+    file: "compliance-front.yml"
+    ref: "main"
+  - project: "datasystem3/corporativo3531325/ci-cd-project-ymls"
+    file: "docker-ci-compose.yml"
+    ref: "main"
+  - project: "datasystem3/corporativo3531325/ci-cd-project-ymls"
+    file: "deploy-docker-compose.yml"
+    ref: "main"

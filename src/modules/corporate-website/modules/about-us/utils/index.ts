@@ -1,0 +1,1 @@
+export { getAboutUsDefaultValues } from "./defaultValues";

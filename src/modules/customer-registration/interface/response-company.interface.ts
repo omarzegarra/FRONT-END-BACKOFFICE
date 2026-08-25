@@ -1,0 +1,42 @@
+
+export interface IResponseCompanyCustomer {
+  codemp:   number;
+  nomemp:   string;
+  fechreg:  Date;
+  horreg:   string;
+  usureg:   string;
+  fechmod:  Date;
+  horamod:  string;
+  usumod:   string;
+  estado:   boolean;
+  libreria: string;
+  ruc:      number;
+  diremp:   string;
+  fempv:    string;
+  empcor:   string;
+  flgsc:    string;
+  libficha: string;
+  objsoc:   string;
+  fecctt:   Date;
+  npreg:    string;
+  seder:    string;
+  capsoc:   number;
+  cabog:    number;
+  cgeren:   number;
+  rutaptd:  string;
+  valnom:   number;
+  fbanc:    string;
+  codgrupo: number;
+  codsubg:  number;
+  telefono: string;
+  empcobro: string;
+  cclicorp: number;
+  fecffee:  string;
+  fcorp:    string;
+  emaile:   string;
+  paginase: string;
+  flgcfun:  number;
+  fperfil:  string;
+  libcperf: string;
+  ubigeo:   string;
+}

@@ -1,0 +1,10 @@
+services:
+  backofficest:
+    build:
+      context: .
+      dockerfile: ${DOCKERFILE:-Dockerfile}
+      target: runtime
+    image: ${CI_REGISTRY_IMAGE}:${TAG}-backofficest
+    container_name: back-office-frontend_develop_st
+    ports:
+      - "${PORT_DEVST}:${DOCKER_IMAGE_PORT}"
